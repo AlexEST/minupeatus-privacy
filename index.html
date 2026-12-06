@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Minu peatus — Privacy Policy</title>
+<style>
+:root{--bg:#F6F3EC;--text:#1A1D21;--muted:#5A5F66;--line:#C9C4B8;--accent:#17624C}
+@media (prefers-color-scheme: dark){:root{--bg:#22262C;--text:#ECEAE4;--muted:#A7ADB5;--line:#3A4048;--accent:#86D4B6}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:28px;margin:0 0 4px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:24px}
+nav.lang{font-size:15px;margin-bottom:32px}
+nav.lang a{margin-right:14px}
+section{scroll-margin-top:16px}
+section+section{margin-top:72px;padding-top:24px;border-top:2px solid var(--line)}
+h2{font-size:18px;margin:32px 0 8px;padding-top:16px;border-top:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+td,th{text-align:left;vertical-align:top;padding:8px 10px 8px 0;border-bottom:1px solid var(--line)}
+td,th{overflow-wrap:anywhere;hyphens:auto}
+th{color:var(--muted);font-weight:500}
+@media (max-width:480px){main{padding:32px 16px 64px} table{font-size:14px} td,th{padding-right:8px}}
+a{color:var(--accent)}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<nav class="lang" aria-label="Language">
+<a href="#en" lang="en">English</a>
+<a href="#ru" lang="ru">Русский</a>
+<a href="#et" lang="et">Eesti</a>
+</nav>
+
+<section id="en" lang="en">
+<h1>Minu peatus — Privacy Policy</h1>
+<p class="meta">App: Minu peatus (Android) · Effective date: on publication · Last updated: 06.12.2026</p>
+<p>Minu peatus is an offline timetable of public transport in Estonia: departures from a stop, direct trips from A to B, your saved routes on the main screen and a map of the stops. The timetable is the open data of the Estonian public transport register. Minu peatus is not an official app and is not connected with any government institution. This policy explains what data the app handles, what stays on your device and which servers the app connects to.</p>
+
+<h2>1. Summary</h2>
+<ul>
+<li>Minu peatus has no account and no sign-up. It shows no ads, has no in-app purchases and contains no analytics, crash-reporting or tracking tools. The developer does not collect personal data.</li>
+<li>Your saved routes, favourite stops, recent stops, the routes of your widgets and your settings are stored only on your device.</li>
+<li>If you allow location, the app uses your approximate location while it is open: for the stops near you in the search and for «My location» on the map. This happens only on your device; your location is never sent anywhere and never stored.</li>
+<li>The app downloads the timetable from its own server and, while the map is shown, map tiles from OpenFreeMap. These requests carry nothing about you beyond what every internet connection carries: your IP address. The Minu peatus server keeps no logs of requests (section 3).</li>
+</ul>
+
+<h2>2. Data processed on your device</h2>
+<table>
+<tr><th>Data</th><th>Why</th><th>Where it goes</th></tr>
+<tr><td>Settings: language, theme, «Wi-Fi only»</td><td>To show the app the way you chose and to download new timetables on the network you chose</td><td>App-private storage on your device. Included in your Android backup and device transfer if you have backup turned on.</td></tr>
+<tr><td>Saved routes, favourite stops and their chosen lines, up to 10 recent stops, the routes shown by your widgets</td><td>To show your departures on the main screen and in the widgets</td><td>App-private storage on your device. Included in your Android backup and device transfer if you have backup turned on.</td></tr>
+<tr><td>The timetable (public data)</td><td>So that search, departures and trips work without the internet</td><td>App-private storage on your device, replaced when a new timetable comes out. Not backed up.</td></tr>
+<tr><td>Map tiles already seen (up to 50 MB)</td><td>So the map opens quickly and shows the streets already seen without the internet</td><td>The app's cache on your device. Not backed up; Android may clear it at any time.</td></tr>
+<tr><td>Approximate location</td><td>Only while the app is open and only if you allowed it, to find the stops near you and to show you on the map</td><td>Used only in memory on your device. Never stored, never sent.</td></tr>
+</table>
+<p>Uninstalling the app, or clearing its data in Android settings, deletes all of the above.</p>
+
+<h2>3. Network connections</h2>
+<table>
+<tr><th>Server</th><th>What for</th></tr>
+<tr><td>Minu peatus server <code>minupeatus.alexest.uk</code> (Cloudflare Workers and R2)</td><td>Once a day in the background, and when you tap «Update now», a small file with the version of the current timetable; when there is a new version, the timetable file itself. Everyone gets the same files; the app sends no data about you. Request logging is switched off on this server.</td></tr>
+<tr><td>OpenFreeMap <code>tiles.openfreemap.org</code></td><td>The map's style, tiles, fonts and icons, only while the map is shown. Like any online map it sees which tiles you load, and so roughly which area you view; after «My location» that is the area around you. Your coordinates themselves are not sent.</td></tr>
+</table>
+<p>All connections use HTTPS. Requests contain no device identifiers; to its own server the app identifies itself only as <code>MinuPeatus/&lt;version&gt; (Android)</code> with a link to the project. As with any website, these servers see your IP address; Cloudflare processes it to deliver the response, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>. Links you tap in the app (the data source, this page) open in your browser.</p>
+
+<h2>4. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Use</th></tr>
+<tr><td>Internet, network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Downloading the timetable and the map; checking whether you are on Wi-Fi when «Wi-Fi only» is on.</td></tr>
+<tr><td>Approximate location (<code>ACCESS_COARSE_LOCATION</code>)</td><td>Optional, asked when you open «Nearby» in the search or tap «My location» on the map. Only to find the stops near you while the app is open, on your device. No precise and no background location. Without it you find stops by name or on the map.</td></tr>
+<tr><td>Start at boot, wake lock, foreground service (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Declared by Android's WorkManager library, which checks for a new timetable once a day, updates the widgets every 15 minutes and restores that schedule after a restart. The app does not start foreground services.</td></tr>
+</table>
+
+<h2>5. Third-party services</h2>
+<ul>
+<li><strong>Cloudflare</strong> hosts the Minu peatus server (section 3 and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>).</li>
+<li><strong>OpenFreeMap</strong> provides the map (section 3, <a href="https://openfreemap.org/">openfreemap.org</a>). Map data © OpenStreetMap contributors, © OpenMapTiles.</li>
+<li><strong>Your phone's location service</strong> determines the approximate location. On most phones it is provided by Google Play services and works under your device's location settings and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+<li><strong>Google Play</strong> distributes the app and gives the developer aggregated, anonymous statistics (such as installs and crashes) under Google's Privacy Policy.</li>
+<li>The timetable is open data of the public transport register (Ühistranspordiregister) of the Ministry of Regional Affairs and Agriculture of Estonia (<a href="https://www.agri.ee/">agri.ee</a>). The app downloads it from its own server; no data about you is sent to the ministry.</li>
+</ul>
+
+<h2>6. Data sharing and sale</h2>
+<p>Minu peatus does not sell, share or transfer any data about you. It does not have any to share.</p>
+
+<h2>7. Data retention</h2>
+<p>Everything the app stores stays on your device until you delete it or uninstall the app; an old timetable is deleted once a new one is installed. The developer has no copy and cannot access, restore or delete it for you. The Minu peatus server keeps no request logs.</p>
+
+<h2>8. Children</h2>
+<p>Minu peatus is a public transport timetable for everyone. It collects no personal data from anyone, children included.</p>
+
+<h2>9. Security</h2>
+<p>App data is kept in Android app-private storage, which other apps cannot read. All network connections are encrypted (HTTPS).</p>
+
+<h2>10. Your rights</h2>
+<p>Because the developer holds no personal data about you, there is nothing to access, correct or delete on the developer's side; your data on the device is under your control in the app and in Android settings. If you write to the developer, your email is used only to reply and is deleted when no longer needed. If you are in the EEA and believe your data protection rights have been infringed, you can contact the Estonian Data Protection Inspectorate (<a href="https://www.aki.ee/en">Andmekaitse Inspektsioon</a>) or the authority of your country.</p>
+
+<h2>11. Changes to this policy</h2>
+<p>If the app starts handling data differently, this page is updated before that version is released, and the date at the top changes.</p>
+
+<h2>12. Contact</h2>
+<p>Alexander Chelpanov, developer of Minu peatus: <a href="mailto:alexander.chelpanov@proton.me">alexander.chelpanov@proton.me</a></p>
+</section>
+
+<section id="ru" lang="ru">
+<h1>Minu peatus — политика конфиденциальности</h1>
+<p class="meta">Приложение: Minu peatus (Android) · Действует: с публикации · Обновлено: 06.12.2026</p>
+<p>Minu peatus — офлайн-расписание общественного транспорта Эстонии: отправления с остановки, прямые рейсы из А в Б, ваши сохранённые маршруты на главном экране и карта остановок. Расписание — открытые данные эстонского регистра общественного транспорта. Minu peatus — неофициальное приложение и не связано с государственными учреждениями. Эта политика объясняет, какие данные обрабатывает приложение, что остаётся на устройстве и к каким серверам оно обращается.</p>
+
+<h2>1. Кратко</h2>
+<ul>
+<li>В Minu peatus нет аккаунта и регистрации. В нём нет рекламы, встроенных покупок, аналитики, отчётов о сбоях и средств отслеживания. Разработчик не собирает персональные данные.</li>
+<li>Сохранённые маршруты, избранные и недавние остановки, маршруты виджетов и настройки хранятся только на вашем устройстве.</li>
+<li>Если вы разрешили геолокацию, приложение использует примерное местоположение, пока оно открыто: для остановок рядом в поиске и для кнопки «Где я» на карте. Это происходит только на устройстве: местоположение никуда не передаётся и не сохраняется.</li>
+<li>Приложение загружает расписание со своего сервера и, пока открыта карта, тайлы карты с OpenFreeMap. Эти запросы не несут о вас ничего, кроме того, что несёт любое интернет-соединение: ваш IP-адрес. Сервер Minu peatus не ведёт журналов запросов (раздел 3).</li>
+</ul>
+
+<h2>2. Данные на устройстве</h2>
+<table>
+<tr><th>Данные</th><th>Зачем</th><th>Где хранятся</th></tr>
+<tr><td>Настройки: язык, тема, «Только по Wi-Fi»</td><td>Чтобы приложение выглядело так, как вы выбрали, и загружало новое расписание в выбранной сети</td><td>Закрытое хранилище приложения на устройстве. Попадает в резервную копию Android и при переносе на новое устройство, если копирование включено.</td></tr>
+<tr><td>Сохранённые маршруты, избранные остановки и выбранные в них линии, до 10 недавних остановок, маршруты виджетов</td><td>Чтобы показывать ваши отправления на главном экране и в виджетах</td><td>Закрытое хранилище приложения на устройстве. Попадает в резервную копию Android и при переносе на новое устройство, если копирование включено.</td></tr>
+<tr><td>Расписание (открытые данные)</td><td>Чтобы поиск, табло и рейсы работали без интернета</td><td>Закрытое хранилище приложения на устройстве, заменяется при выходе нового расписания. В резервную копию не попадает.</td></tr>
+<tr><td>Уже просмотренные тайлы карты (до 50 МБ)</td><td>Чтобы карта открывалась быстро и показывала уже просмотренные улицы без интернета</td><td>Кэш приложения на устройстве. В резервную копию не попадает; Android может очистить его в любой момент.</td></tr>
+<tr><td>Примерное местоположение</td><td>Только пока приложение открыто и только если вы разрешили — чтобы найти остановки рядом и показать вас на карте</td><td>Используется только в памяти устройства. Не сохраняется и не передаётся.</td></tr>
+</table>
+<p>Удаление приложения или очистка его данных в настройках Android удаляет всё перечисленное.</p>
+
+<h2>3. Сетевые соединения</h2>
+<table>
+<tr><th>Сервер</th><th>Зачем</th></tr>
+<tr><td>Сервер Minu peatus <code>minupeatus.alexest.uk</code> (Cloudflare Workers и R2)</td><td>Раз в сутки в фоне и по кнопке «Обновить сейчас» — маленький файл с версией текущего расписания; когда выходит новая версия — сам файл расписания. Все получают одни и те же файлы; приложение не отправляет данных о вас. Журналы запросов на этом сервере отключены.</td></tr>
+<tr><td>OpenFreeMap <code>tiles.openfreemap.org</code></td><td>Стиль, тайлы, шрифты и значки карты — только пока открыта карта. Как любая онлайн-карта, сервер видит, какие тайлы вы загружаете, а значит, примерно и какую область смотрите; после «Где я» это область вокруг вас. Сами координаты не передаются.</td></tr>
+</table>
+<p>Все соединения идут по HTTPS. В запросах нет идентификаторов устройства; своему серверу приложение представляется только как <code>MinuPeatus/&lt;версия&gt; (Android)</code> со ссылкой на проект. Как и любой сайт, эти серверы видят ваш IP-адрес; Cloudflare обрабатывает его, чтобы доставить ответ, по <a href="https://www.cloudflare.com/privacypolicy/">политике конфиденциальности Cloudflare</a>. Ссылки, которые вы нажимаете в приложении (источник данных, эта страница), открываются в браузере.</p>
+
+<h2>4. Разрешения</h2>
+<table>
+<tr><th>Разрешение</th><th>Использование</th></tr>
+<tr><td>Интернет, состояние сети (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Загрузка расписания и карты; проверка, подключён ли Wi-Fi, когда включено «Только по Wi-Fi».</td></tr>
+<tr><td>Примерное местоположение (<code>ACCESS_COARSE_LOCATION</code>)</td><td>По желанию; запрашивается, когда вы открываете «Рядом» в поиске или нажимаете «Где я» на карте. Только чтобы найти остановки рядом, пока приложение открыто, на устройстве. Ни точного, ни фонового местоположения. Без него остановки ищутся по названию или на карте.</td></tr>
+<tr><td>Запуск при включении, удержание пробуждения, служба переднего плана (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Объявлены библиотекой Android WorkManager, которая раз в сутки проверяет новое расписание, раз в 15 минут обновляет виджеты и восстанавливает это расписание после перезагрузки. Служб переднего плана приложение не запускает.</td></tr>
+</table>
+
+<h2>5. Сторонние сервисы</h2>
+<ul>
+<li><strong>Cloudflare</strong> — хостинг сервера Minu peatus (раздел 3 и <a href="https://www.cloudflare.com/privacypolicy/">политика конфиденциальности Cloudflare</a>).</li>
+<li><strong>OpenFreeMap</strong> — карта (раздел 3, <a href="https://openfreemap.org/">openfreemap.org</a>). Данные карты © участники OpenStreetMap, © OpenMapTiles.</li>
+<li><strong>Служба геолокации телефона</strong> определяет примерное местоположение. На большинстве телефонов это сервисы Google Play; они работают по настройкам геолокации устройства и <a href="https://policies.google.com/privacy">политике конфиденциальности Google</a>.</li>
+<li><strong>Google Play</strong> распространяет приложение и даёт разработчику обобщённую анонимную статистику (установки, сбои) по политике конфиденциальности Google.</li>
+<li>Расписание — открытые данные регистра общественного транспорта (Ühistranspordiregister) Министерства регионального развития и сельского хозяйства Эстонии (<a href="https://www.agri.ee/">agri.ee</a>). Приложение загружает его со своего сервера; министерству данные о вас не передаются.</li>
+</ul>
+
+<h2>6. Передача и продажа данных</h2>
+<p>Minu peatus не продаёт, не передаёт и не раскрывает данных о вас. Таких данных у него нет.</p>
+
+<h2>7. Срок хранения</h2>
+<p>Всё, что хранит приложение, остаётся на устройстве, пока вы это не удалите или не удалите приложение; старое расписание удаляется после установки нового. У разработчика нет копии, и он не может получить, восстановить или удалить эти данные за вас. Сервер Minu peatus не ведёт журналов запросов.</p>
+
+<h2>8. Дети</h2>
+<p>Minu peatus — расписание общественного транспорта для всех. Оно не собирает персональных данных ни у кого, в том числе у детей.</p>
+
+<h2>9. Безопасность</h2>
+<p>Данные приложения лежат в закрытом хранилище Android, недоступном другим приложениям. Все сетевые соединения зашифрованы (HTTPS).</p>
+
+<h2>10. Ваши права</h2>
+<p>У разработчика нет персональных данных о вас, поэтому на его стороне нечего запрашивать, исправлять или удалять; данными на устройстве вы управляете сами — в приложении и в настройках Android. Если вы напишете разработчику, ваш адрес используется только для ответа и удаляется, когда больше не нужен. Если вы находитесь в ЕЭЗ и считаете, что ваши права на защиту данных нарушены, вы можете обратиться в Инспекцию по защите данных Эстонии (<a href="https://www.aki.ee/ru">Andmekaitse Inspektsioon</a>) или в надзорный орган своей страны.</p>
+
+<h2>11. Изменения политики</h2>
+<p>Если приложение начнёт обращаться с данными иначе, эта страница обновится до выхода такой версии, и дата вверху изменится.</p>
+
+<h2>12. Контакт</h2>
+<p>Alexander Chelpanov, разработчик Minu peatus: <a href="mailto:alexander.chelpanov@proton.me">alexander.chelpanov@proton.me</a></p>
+</section>
+
+<section id="et" lang="et">
+<h1>Minu peatus — privaatsuspoliitika</h1>
+<p class="meta">Rakendus: Minu peatus (Android) · Kehtib: avaldamisest · Uuendatud: 06.12.2026</p>
+<p>Minu peatus on Eesti ühistranspordi võrguühenduseta sõiduplaan: väljumised peatusest, otsesõidud punktist A punkti B, teie salvestatud marsruudid avaekraanil ja peatuste kaart. Sõiduplaan on Eesti ühistranspordiregistri avaandmed. Minu peatus ei ole ametlik rakendus ega ole seotud ühegi riigiasutusega. See poliitika selgitab, milliseid andmeid rakendus töötleb, mis jääb teie seadmesse ja milliste serveritega rakendus ühendub.</p>
+
+<h2>1. Kokkuvõte</h2>
+<ul>
+<li>Minu peatusel ei ole kontot ega registreerimist. Selles ei ole reklaami, rakendusesiseseid oste, analüütikat, krahhiaruandeid ega jälgimisvahendeid. Arendaja ei kogu isikuandmeid.</li>
+<li>Salvestatud marsruudid, lemmik- ja hiljutised peatused, vidinate marsruudid ja seaded hoitakse ainult teie seadmes.</li>
+<li>Kui lubate asukoha, kasutab rakendus teie ligikaudset asukohta, kuni see on avatud: lähedal asuvate peatuste jaoks otsingus ja kaardil nupu «Minu asukoht» jaoks. See toimub ainult teie seadmes; teie asukohta ei saadeta kuhugi ega salvestata.</li>
+<li>Rakendus laadib sõiduplaani oma serverist ja kaardi avamise ajal kaardipaanid OpenFreeMapist. Need päringud ei sisalda teie kohta midagi peale selle, mida sisaldab iga internetiühendus: teie IP-aadressi. Minu peatuse server päringulogisid ei pea (punkt 3).</li>
+</ul>
+
+<h2>2. Seadmes töödeldavad andmed</h2>
+<table>
+<tr><th>Andmed</th><th>Milleks</th><th>Kus hoitakse</th></tr>
+<tr><td>Seaded: keel, teema, «Ainult WiFi kaudu»</td><td>Et rakendus näeks välja nii, nagu valisite, ja laadiks uue sõiduplaani valitud võrgus</td><td>Rakenduse privaatne salvestusruum teie seadmes. Kuulub Androidi varukoopiasse ja seadme vahetusel ülekandesse, kui varundus on sisse lülitatud.</td></tr>
+<tr><td>Salvestatud marsruudid, lemmikpeatused ja neis valitud liinid, kuni 10 hiljutist peatust, vidinate marsruudid</td><td>Et näidata teie väljumisi avaekraanil ja vidinates</td><td>Rakenduse privaatne salvestusruum teie seadmes. Kuulub Androidi varukoopiasse ja seadme vahetusel ülekandesse, kui varundus on sisse lülitatud.</td></tr>
+<tr><td>Sõiduplaan (avaandmed)</td><td>Et otsing, väljumised ja reisid töötaksid ilma internetita</td><td>Rakenduse privaatne salvestusruum teie seadmes; asendatakse uue sõiduplaani ilmumisel. Varukoopiasse ei kuulu.</td></tr>
+<tr><td>Juba vaadatud kaardipaanid (kuni 50 MB)</td><td>Et kaart avaneks kiiresti ja näitaks juba vaadatud tänavaid ilma internetita</td><td>Rakenduse vahemälu teie seadmes. Varukoopiasse ei kuulu; Android võib selle igal ajal tühjendada.</td></tr>
+<tr><td>Ligikaudne asukoht</td><td>Ainult siis, kui rakendus on avatud ja olete selle lubanud — lähedal asuvate peatuste leidmiseks ja teie näitamiseks kaardil</td><td>Kasutatakse ainult seadme mälus. Ei salvestata ega saadeta.</td></tr>
+</table>
+<p>Rakenduse eemaldamine või selle andmete kustutamine Androidi seadetes kustutab kõik eelnimetatu.</p>
+
+<h2>3. Võrguühendused</h2>
+<table>
+<tr><th>Server</th><th>Milleks</th></tr>
+<tr><td>Minu peatuse server <code>minupeatus.alexest.uk</code> (Cloudflare Workers ja R2)</td><td>Kord päevas taustal ja nupu «Uuenda kohe» peale väike fail kehtiva sõiduplaani versiooniga; uue versiooni ilmumisel sõiduplaani fail ise. Kõik saavad samad failid; rakendus ei saada teie kohta andmeid. Päringute logimine on selles serveris välja lülitatud.</td></tr>
+<tr><td>OpenFreeMap <code>tiles.openfreemap.org</code></td><td>Kaardi stiil, paanid, fondid ja ikoonid — ainult siis, kui kaart on avatud. Nagu iga veebikaart, näeb server, milliseid paane laadite, ja seega ligikaudu, millist ala vaatate; pärast nuppu «Minu asukoht» on see ala teie ümber. Teie koordinaate ennast ei saadeta.</td></tr>
+</table>
+<p>Kõik ühendused kasutavad HTTPS-i. Päringutes pole seadme tunnuseid; oma serverile esitleb rakendus end ainult kui <code>MinuPeatus/&lt;versioon&gt; (Android)</code> koos lingiga projektile. Nagu iga veebisait, näevad need serverid teie IP-aadressi; Cloudflare töötleb seda vastuse edastamiseks vastavalt <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare'i privaatsuspoliitikale</a>. Lingid, mida rakenduses vajutate (andmeallikas, see leht), avanevad brauseris.</p>
+
+<h2>4. Õigused</h2>
+<table>
+<tr><th>Õigus</th><th>Kasutus</th></tr>
+<tr><td>Internet, võrgu olek (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Sõiduplaani ja kaardi laadimine; kontroll, kas olete Wi-Fi võrgus, kui «Ainult WiFi kaudu» on sees.</td></tr>
+<tr><td>Ligikaudne asukoht (<code>ACCESS_COARSE_LOCATION</code>)</td><td>Valikuline; küsitakse, kui avate otsingus «Lähedal» või vajutate kaardil «Minu asukoht». Ainult lähedal asuvate peatuste leidmiseks, kuni rakendus on avatud, teie seadmes. Ei täpset ega taustal asukohta. Ilma selleta leiate peatused nime järgi või kaardilt.</td></tr>
+<tr><td>Käivitus seadme sisselülitamisel, ärkvel hoidmine, esiplaani teenus (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Deklareerib Androidi teek WorkManager, mis kontrollib kord päevas uut sõiduplaani, uuendab vidinaid iga 15 minuti järel ja taastab selle ajakava pärast taaskäivitust. Rakendus esiplaani teenuseid ei käivita.</td></tr>
+</table>
+
+<h2>5. Kolmandate osapoolte teenused</h2>
+<ul>
+<li><strong>Cloudflare</strong> majutab Minu peatuse serverit (punkt 3 ja <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare'i privaatsuspoliitika</a>).</li>
+<li><strong>OpenFreeMap</strong> annab kaardi (punkt 3, <a href="https://openfreemap.org/">openfreemap.org</a>). Kaardiandmed © OpenStreetMapi kaastöötajad, © OpenMapTiles.</li>
+<li><strong>Teie telefoni asukohateenus</strong> määrab ligikaudse asukoha. Enamikus telefonides pakuvad seda Google Play teenused, mis töötavad teie seadme asukohaseadete ja <a href="https://policies.google.com/privacy">Google'i privaatsuspoliitika</a> järgi.</li>
+<li><strong>Google Play</strong> levitab rakendust ja annab arendajale koondatud anonüümset statistikat (näiteks paigaldused ja krahhid) Google'i privaatsuspoliitika järgi.</li>
+<li>Sõiduplaan on Regionaal- ja Põllumajandusministeeriumi ühistranspordiregistri avaandmed (<a href="https://www.agri.ee/">agri.ee</a>). Rakendus laadib selle oma serverist; ministeeriumile teie kohta andmeid ei saadeta.</li>
+</ul>
+
+<h2>6. Andmete jagamine ja müük</h2>
+<p>Minu peatus ei müü, jaga ega edasta teie kohta andmeid. Tal ei ole selliseid andmeid.</p>
+
+<h2>7. Säilitamine</h2>
+<p>Kõik, mida rakendus hoiab, jääb teie seadmesse, kuni te selle kustutate või rakenduse eemaldate; vana sõiduplaan kustutatakse pärast uue paigaldamist. Arendajal ei ole koopiat ning ta ei saa neid andmeid teie eest vaadata, taastada ega kustutada. Minu peatuse server päringulogisid ei pea.</p>
+
+<h2>8. Lapsed</h2>
+<p>Minu peatus on ühistranspordi sõiduplaan kõigile. See ei kogu kelleltki isikuandmeid, ka lastelt mitte.</p>
+
+<h2>9. Turvalisus</h2>
+<p>Rakenduse andmeid hoitakse Androidi rakenduse privaatses salvestusruumis, mida teised rakendused lugeda ei saa. Kõik võrguühendused on krüpteeritud (HTTPS).</p>
+
+<h2>10. Teie õigused</h2>
+<p>Kuna arendajal ei ole teie kohta isikuandmeid, ei ole arendaja poolel midagi vaadata, parandada ega kustutada; seadmes olevaid andmeid haldate ise rakenduses ja Androidi seadetes. Kui kirjutate arendajale, kasutatakse teie e-posti aadressi ainult vastamiseks ja see kustutatakse, kui seda enam vaja pole. Kui olete EMP-s ja leiate, et teie andmekaitseõigusi on rikutud, võite pöörduda Andmekaitse Inspektsiooni (<a href="https://www.aki.ee/">aki.ee</a>) või oma riigi järelevalveasutuse poole.</p>
+
+<h2>11. Poliitika muudatused</h2>
+<p>Kui rakendus hakkab andmeid teisiti käsitlema, uuendatakse seda lehte enne sellise versiooni avaldamist ja kuupäev üleval muutub.</p>
+
+<h2>12. Kontakt</h2>
+<p>Alexander Chelpanov, Minu peatuse arendaja: <a href="mailto:alexander.chelpanov@proton.me">alexander.chelpanov@proton.me</a></p>
+</section>
+</main>
+</body>
+</html>
