@@ -35,14 +35,14 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 
 <section id="en" lang="en">
 <h1>Minu peatus — Privacy Policy</h1>
-<p class="meta">App: Minu peatus (Android) · Effective date: on publication · Last updated: 06.12.2026</p>
+<p class="meta">App: Minu peatus (Android) · Effective date: on publication · Last updated: 07.12.2026</p>
 <p>Minu peatus is an offline timetable of public transport in Estonia: departures from a stop, direct trips from A to B, your saved routes on the main screen and a map of the stops. The timetable is the open data of the Estonian public transport register. Minu peatus is not an official app and is not connected with any government institution. This policy explains what data the app handles, what stays on your device and which servers the app connects to.</p>
 
 <h2>1. Summary</h2>
 <ul>
 <li>Minu peatus has no account and no sign-up. It shows no ads, has no in-app purchases and contains no analytics, crash-reporting or tracking tools. The developer does not collect personal data.</li>
 <li>Your saved routes, favourite stops, recent stops, the routes of your widgets and your settings are stored only on your device.</li>
-<li>If you allow location, the app uses your approximate location while it is open: for the stops near you in the search and for «My location» on the map. This happens only on your device; your location is never sent anywhere and never stored.</li>
+<li>If you allow location, the app uses your location — precise or approximate, as you choose in Android's dialog — while it is open: for the stops near you in the search and for «My location» on the map. This happens only on your device; your location is never sent anywhere and never stored.</li>
 <li>The app downloads the timetable from its own server and, while the map is shown, map tiles from OpenFreeMap. These requests carry nothing about you beyond what every internet connection carries: your IP address. The Minu peatus server keeps no logs of requests (section 3).</li>
 </ul>
 
@@ -53,7 +53,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <tr><td>Saved routes, favourite stops and their chosen lines, up to 10 recent stops, the routes shown by your widgets</td><td>To show your departures on the main screen and in the widgets</td><td>App-private storage on your device. Included in your Android backup and device transfer if you have backup turned on.</td></tr>
 <tr><td>The timetable (public data)</td><td>So that search, departures and trips work without the internet</td><td>App-private storage on your device, replaced when a new timetable comes out. Not backed up.</td></tr>
 <tr><td>Map tiles already seen (up to 50 MB)</td><td>So the map opens quickly and shows the streets already seen without the internet</td><td>The app's cache on your device. Not backed up; Android may clear it at any time.</td></tr>
-<tr><td>Approximate location</td><td>Only while the app is open and only if you allowed it, to find the stops near you and to show you on the map</td><td>Used only in memory on your device. Never stored, never sent.</td></tr>
+<tr><td>Location, precise or approximate as you chose</td><td>Only while the app is open and only if you allowed it, to find the stops near you and to show you on the map</td><td>Used only in memory on your device. Never stored, never sent.</td></tr>
 </table>
 <p>Uninstalling the app, or clearing its data in Android settings, deletes all of the above.</p>
 
@@ -69,7 +69,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <table>
 <tr><th>Permission</th><th>Use</th></tr>
 <tr><td>Internet, network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Downloading the timetable and the map; checking whether you are on Wi-Fi when «Wi-Fi only» is on.</td></tr>
-<tr><td>Approximate location (<code>ACCESS_COARSE_LOCATION</code>)</td><td>Optional, asked when you open «Nearby» in the search or tap «My location» on the map. Only to find the stops near you while the app is open, on your device. No precise and no background location. Without it you find stops by name or on the map.</td></tr>
+<tr><td>Precise and approximate location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>)</td><td>Optional, asked when you open «Nearby» in the search or tap «My location» on the map. Android lets you choose: precise places you and the stops near you exactly; approximate is blurred to about 3 km². Only while the app is open, on your device. No background location. Without it you find stops by name or on the map.</td></tr>
 <tr><td>Start at boot, wake lock, foreground service (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Declared by Android's WorkManager library, which checks for a new timetable once a day, updates the widgets every 15 minutes and restores that schedule after a restart. The app does not start foreground services.</td></tr>
 </table>
 
@@ -77,7 +77,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <ul>
 <li><strong>Cloudflare</strong> hosts the Minu peatus server (section 3 and <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's Privacy Policy</a>).</li>
 <li><strong>OpenFreeMap</strong> provides the map (section 3, <a href="https://openfreemap.org/">openfreemap.org</a>). Map data © OpenStreetMap contributors, © OpenMapTiles.</li>
-<li><strong>Your phone's location service</strong> determines the approximate location. On most phones it is provided by Google Play services and works under your device's location settings and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+<li><strong>Your phone's location service</strong> determines the location. On most phones it is provided by Google Play services and works under your device's location settings and <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
 <li><strong>Google Play</strong> distributes the app and gives the developer aggregated, anonymous statistics (such as installs and crashes) under Google's Privacy Policy.</li>
 <li>The timetable is open data of the public transport register (Ühistranspordiregister) of the Ministry of Regional Affairs and Agriculture of Estonia (<a href="https://www.agri.ee/">agri.ee</a>). The app downloads it from its own server; no data about you is sent to the ministry.</li>
 </ul>
@@ -106,14 +106,14 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 
 <section id="ru" lang="ru">
 <h1>Minu peatus — политика конфиденциальности</h1>
-<p class="meta">Приложение: Minu peatus (Android) · Действует: с публикации · Обновлено: 06.12.2026</p>
+<p class="meta">Приложение: Minu peatus (Android) · Действует: с публикации · Обновлено: 07.12.2026</p>
 <p>Minu peatus — офлайн-расписание общественного транспорта Эстонии: отправления с остановки, прямые рейсы из А в Б, ваши сохранённые маршруты на главном экране и карта остановок. Расписание — открытые данные эстонского регистра общественного транспорта. Minu peatus — неофициальное приложение и не связано с государственными учреждениями. Эта политика объясняет, какие данные обрабатывает приложение, что остаётся на устройстве и к каким серверам оно обращается.</p>
 
 <h2>1. Кратко</h2>
 <ul>
 <li>В Minu peatus нет аккаунта и регистрации. В нём нет рекламы, встроенных покупок, аналитики, отчётов о сбоях и средств отслеживания. Разработчик не собирает персональные данные.</li>
 <li>Сохранённые маршруты, избранные и недавние остановки, маршруты виджетов и настройки хранятся только на вашем устройстве.</li>
-<li>Если вы разрешили геолокацию, приложение использует примерное местоположение, пока оно открыто: для остановок рядом в поиске и для кнопки «Где я» на карте. Это происходит только на устройстве: местоположение никуда не передаётся и не сохраняется.</li>
+<li>Если вы разрешили геолокацию, приложение использует местоположение — точное или примерное, как вы выберете в окне Android, — пока оно открыто: для остановок рядом в поиске и для кнопки «Где я» на карте. Это происходит только на устройстве: местоположение никуда не передаётся и не сохраняется.</li>
 <li>Приложение загружает расписание со своего сервера и, пока открыта карта, тайлы карты с OpenFreeMap. Эти запросы не несут о вас ничего, кроме того, что несёт любое интернет-соединение: ваш IP-адрес. Сервер Minu peatus не ведёт журналов запросов (раздел 3).</li>
 </ul>
 
@@ -124,7 +124,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <tr><td>Сохранённые маршруты, избранные остановки и выбранные в них линии, до 10 недавних остановок, маршруты виджетов</td><td>Чтобы показывать ваши отправления на главном экране и в виджетах</td><td>Закрытое хранилище приложения на устройстве. Попадает в резервную копию Android и при переносе на новое устройство, если копирование включено.</td></tr>
 <tr><td>Расписание (открытые данные)</td><td>Чтобы поиск, табло и рейсы работали без интернета</td><td>Закрытое хранилище приложения на устройстве, заменяется при выходе нового расписания. В резервную копию не попадает.</td></tr>
 <tr><td>Уже просмотренные тайлы карты (до 50 МБ)</td><td>Чтобы карта открывалась быстро и показывала уже просмотренные улицы без интернета</td><td>Кэш приложения на устройстве. В резервную копию не попадает; Android может очистить его в любой момент.</td></tr>
-<tr><td>Примерное местоположение</td><td>Только пока приложение открыто и только если вы разрешили — чтобы найти остановки рядом и показать вас на карте</td><td>Используется только в памяти устройства. Не сохраняется и не передаётся.</td></tr>
+<tr><td>Местоположение, точное или примерное — как вы выбрали</td><td>Только пока приложение открыто и только если вы разрешили — чтобы найти остановки рядом и показать вас на карте</td><td>Используется только в памяти устройства. Не сохраняется и не передаётся.</td></tr>
 </table>
 <p>Удаление приложения или очистка его данных в настройках Android удаляет всё перечисленное.</p>
 
@@ -140,7 +140,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <table>
 <tr><th>Разрешение</th><th>Использование</th></tr>
 <tr><td>Интернет, состояние сети (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Загрузка расписания и карты; проверка, подключён ли Wi-Fi, когда включено «Только по Wi-Fi».</td></tr>
-<tr><td>Примерное местоположение (<code>ACCESS_COARSE_LOCATION</code>)</td><td>По желанию; запрашивается, когда вы открываете «Рядом» в поиске или нажимаете «Где я» на карте. Только чтобы найти остановки рядом, пока приложение открыто, на устройстве. Ни точного, ни фонового местоположения. Без него остановки ищутся по названию или на карте.</td></tr>
+<tr><td>Точное и примерное местоположение (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>)</td><td>По желанию; запрашивается, когда вы открываете «Рядом» в поиске или нажимаете «Где я» на карте. Android даёт выбрать: точное показывает вас и остановки рядом точно, примерное огрублено примерно до 3 км². Только пока приложение открыто, на устройстве. Фонового местоположения нет. Без него остановки ищутся по названию или на карте.</td></tr>
 <tr><td>Запуск при включении, удержание пробуждения, служба переднего плана (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Объявлены библиотекой Android WorkManager, которая раз в сутки проверяет новое расписание, раз в 15 минут обновляет виджеты и восстанавливает это расписание после перезагрузки. Служб переднего плана приложение не запускает.</td></tr>
 </table>
 
@@ -148,7 +148,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <ul>
 <li><strong>Cloudflare</strong> — хостинг сервера Minu peatus (раздел 3 и <a href="https://www.cloudflare.com/privacypolicy/">политика конфиденциальности Cloudflare</a>).</li>
 <li><strong>OpenFreeMap</strong> — карта (раздел 3, <a href="https://openfreemap.org/">openfreemap.org</a>). Данные карты © участники OpenStreetMap, © OpenMapTiles.</li>
-<li><strong>Служба геолокации телефона</strong> определяет примерное местоположение. На большинстве телефонов это сервисы Google Play; они работают по настройкам геолокации устройства и <a href="https://policies.google.com/privacy">политике конфиденциальности Google</a>.</li>
+<li><strong>Служба геолокации телефона</strong> определяет местоположение. На большинстве телефонов это сервисы Google Play; они работают по настройкам геолокации устройства и <a href="https://policies.google.com/privacy">политике конфиденциальности Google</a>.</li>
 <li><strong>Google Play</strong> распространяет приложение и даёт разработчику обобщённую анонимную статистику (установки, сбои) по политике конфиденциальности Google.</li>
 <li>Расписание — открытые данные регистра общественного транспорта (Ühistranspordiregister) Министерства регионального развития и сельского хозяйства Эстонии (<a href="https://www.agri.ee/">agri.ee</a>). Приложение загружает его со своего сервера; министерству данные о вас не передаются.</li>
 </ul>
@@ -177,14 +177,14 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 
 <section id="et" lang="et">
 <h1>Minu peatus — privaatsuspoliitika</h1>
-<p class="meta">Rakendus: Minu peatus (Android) · Kehtib: avaldamisest · Uuendatud: 06.12.2026</p>
+<p class="meta">Rakendus: Minu peatus (Android) · Kehtib: avaldamisest · Uuendatud: 07.12.2026</p>
 <p>Minu peatus on Eesti ühistranspordi võrguühenduseta sõiduplaan: väljumised peatusest, otsesõidud punktist A punkti B, teie salvestatud marsruudid avaekraanil ja peatuste kaart. Sõiduplaan on Eesti ühistranspordiregistri avaandmed. Minu peatus ei ole ametlik rakendus ega ole seotud ühegi riigiasutusega. See poliitika selgitab, milliseid andmeid rakendus töötleb, mis jääb teie seadmesse ja milliste serveritega rakendus ühendub.</p>
 
 <h2>1. Kokkuvõte</h2>
 <ul>
 <li>Minu peatusel ei ole kontot ega registreerimist. Selles ei ole reklaami, rakendusesiseseid oste, analüütikat, krahhiaruandeid ega jälgimisvahendeid. Arendaja ei kogu isikuandmeid.</li>
 <li>Salvestatud marsruudid, lemmik- ja hiljutised peatused, vidinate marsruudid ja seaded hoitakse ainult teie seadmes.</li>
-<li>Kui lubate asukoha, kasutab rakendus teie ligikaudset asukohta, kuni see on avatud: lähedal asuvate peatuste jaoks otsingus ja kaardil nupu «Minu asukoht» jaoks. See toimub ainult teie seadmes; teie asukohta ei saadeta kuhugi ega salvestata.</li>
+<li>Kui lubate asukoha, kasutab rakendus teie asukohta — täpset või ligikaudset, nagu Androidi aknas valite —, kuni see on avatud: lähedal asuvate peatuste jaoks otsingus ja kaardil nupu «Minu asukoht» jaoks. See toimub ainult teie seadmes; teie asukohta ei saadeta kuhugi ega salvestata.</li>
 <li>Rakendus laadib sõiduplaani oma serverist ja kaardi avamise ajal kaardipaanid OpenFreeMapist. Need päringud ei sisalda teie kohta midagi peale selle, mida sisaldab iga internetiühendus: teie IP-aadressi. Minu peatuse server päringulogisid ei pea (punkt 3).</li>
 </ul>
 
@@ -195,7 +195,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <tr><td>Salvestatud marsruudid, lemmikpeatused ja neis valitud liinid, kuni 10 hiljutist peatust, vidinate marsruudid</td><td>Et näidata teie väljumisi avaekraanil ja vidinates</td><td>Rakenduse privaatne salvestusruum teie seadmes. Kuulub Androidi varukoopiasse ja seadme vahetusel ülekandesse, kui varundus on sisse lülitatud.</td></tr>
 <tr><td>Sõiduplaan (avaandmed)</td><td>Et otsing, väljumised ja reisid töötaksid ilma internetita</td><td>Rakenduse privaatne salvestusruum teie seadmes; asendatakse uue sõiduplaani ilmumisel. Varukoopiasse ei kuulu.</td></tr>
 <tr><td>Juba vaadatud kaardipaanid (kuni 50 MB)</td><td>Et kaart avaneks kiiresti ja näitaks juba vaadatud tänavaid ilma internetita</td><td>Rakenduse vahemälu teie seadmes. Varukoopiasse ei kuulu; Android võib selle igal ajal tühjendada.</td></tr>
-<tr><td>Ligikaudne asukoht</td><td>Ainult siis, kui rakendus on avatud ja olete selle lubanud — lähedal asuvate peatuste leidmiseks ja teie näitamiseks kaardil</td><td>Kasutatakse ainult seadme mälus. Ei salvestata ega saadeta.</td></tr>
+<tr><td>Asukoht, täpne või ligikaudne — nagu valisite</td><td>Ainult siis, kui rakendus on avatud ja olete selle lubanud — lähedal asuvate peatuste leidmiseks ja teie näitamiseks kaardil</td><td>Kasutatakse ainult seadme mälus. Ei salvestata ega saadeta.</td></tr>
 </table>
 <p>Rakenduse eemaldamine või selle andmete kustutamine Androidi seadetes kustutab kõik eelnimetatu.</p>
 
@@ -211,7 +211,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <table>
 <tr><th>Õigus</th><th>Kasutus</th></tr>
 <tr><td>Internet, võrgu olek (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Sõiduplaani ja kaardi laadimine; kontroll, kas olete Wi-Fi võrgus, kui «Ainult WiFi kaudu» on sees.</td></tr>
-<tr><td>Ligikaudne asukoht (<code>ACCESS_COARSE_LOCATION</code>)</td><td>Valikuline; küsitakse, kui avate otsingus «Lähedal» või vajutate kaardil «Minu asukoht». Ainult lähedal asuvate peatuste leidmiseks, kuni rakendus on avatud, teie seadmes. Ei täpset ega taustal asukohta. Ilma selleta leiate peatused nime järgi või kaardilt.</td></tr>
+<tr><td>Täpne ja ligikaudne asukoht (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>)</td><td>Valikuline; küsitakse, kui avate otsingus «Lähedal» või vajutate kaardil «Minu asukoht». Android laseb valida: täpne näitab teid ja lähedal asuvaid peatusi täpselt, ligikaudne on üldistatud umbes 3 km²-ni. Ainult siis, kui rakendus on avatud, teie seadmes. Taustal asukohta ei kasutata. Ilma selleta leiate peatused nime järgi või kaardilt.</td></tr>
 <tr><td>Käivitus seadme sisselülitamisel, ärkvel hoidmine, esiplaani teenus (<code>RECEIVE_BOOT_COMPLETED</code>, <code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>)</td><td>Deklareerib Androidi teek WorkManager, mis kontrollib kord päevas uut sõiduplaani, uuendab vidinaid iga 15 minuti järel ja taastab selle ajakava pärast taaskäivitust. Rakendus esiplaani teenuseid ei käivita.</td></tr>
 </table>
 
@@ -219,7 +219,7 @@ code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;overflow-w
 <ul>
 <li><strong>Cloudflare</strong> majutab Minu peatuse serverit (punkt 3 ja <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare'i privaatsuspoliitika</a>).</li>
 <li><strong>OpenFreeMap</strong> annab kaardi (punkt 3, <a href="https://openfreemap.org/">openfreemap.org</a>). Kaardiandmed © OpenStreetMapi kaastöötajad, © OpenMapTiles.</li>
-<li><strong>Teie telefoni asukohateenus</strong> määrab ligikaudse asukoha. Enamikus telefonides pakuvad seda Google Play teenused, mis töötavad teie seadme asukohaseadete ja <a href="https://policies.google.com/privacy">Google'i privaatsuspoliitika</a> järgi.</li>
+<li><strong>Teie telefoni asukohateenus</strong> määrab asukoha. Enamikus telefonides pakuvad seda Google Play teenused, mis töötavad teie seadme asukohaseadete ja <a href="https://policies.google.com/privacy">Google'i privaatsuspoliitika</a> järgi.</li>
 <li><strong>Google Play</strong> levitab rakendust ja annab arendajale koondatud anonüümset statistikat (näiteks paigaldused ja krahhid) Google'i privaatsuspoliitika järgi.</li>
 <li>Sõiduplaan on Regionaal- ja Põllumajandusministeeriumi ühistranspordiregistri avaandmed (<a href="https://www.agri.ee/">agri.ee</a>). Rakendus laadib selle oma serverist; ministeeriumile teie kohta andmeid ei saadeta.</li>
 </ul>
